@@ -26,13 +26,6 @@
 <h2 align="left">Languages and Tools:</h2>
 <div>
     <img
-        src="https://github.com/devicons/devicon/blob/master/icons/php/php-plain.svg"
-        title="PHP"
-        alt="PHP"
-        width="40"
-        height="40"
-      />&nbsp;
-    <img
         src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg"
         title="MySQL"
         alt="MySQL"
@@ -47,58 +40,9 @@
         height="40"
     />&nbsp;
     <img
-        src="https://github.com/devicons/devicon/blob/master/icons/yii/yii-original-wordmark.svg"
-        title="Yii2"
-        alt="Yii2"
-        width="40"
-        height="40"
-    />&nbsp;
-    <img
-        src="https://github.com/devicons/devicon/blob/master/icons/magento/magento-original.svg"
-        title="Magento"
-        alt="Magento"
-        width="40"
-        height="40"
-    />&nbsp;
-    <img
         src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg"
         title="Vue"
         alt="Vue"
-        width="40"
-        height="40"
-    />&nbsp;
-    <img
-        src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg"
-        title="Tailwindcss"
-        alt="Tailwindcss"
-        width="40"
-        height="40"
-    />&nbsp;
-    <img
-        src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-plain.svg"
-        title="Bootstrap"
-        alt="Bootstrap"
-        width="40"
-        height="40"
-    />&nbsp;
-    <img
-        src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg"
-        title="HTML5"
-        alt="HTML"
-        width="40"
-        height="40"
-    />&nbsp;
-    <img
-        src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg"
-        title="CSS"
-        alt="CSS"
-        width="40"
-        height="40"
-    />&nbsp;
-    <img
-        src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain.svg"
-        title="Docker"
-        alt="Docker"
         width="40"
         height="40"
     />&nbsp;
